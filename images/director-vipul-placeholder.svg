@@ -1,0 +1,15 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="100" cy="100" r="100" fill="#FEF9E1"/>
+  <circle cx="100" cy="80" r="30" fill="#564105"/>
+  <rect x="85" y="110" width="30" height="40" rx="5" fill="#E98C00"/>
+  <circle cx="100" cy="180" r="15" fill="#564105"/>
+  <text x="100" y="185" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="10" font-weight="bold">AA</text>
+  <!-- Calculator -->
+  <rect x="75" y="45" width="50" height="35" rx="5" fill="#E98C00"/>
+  <circle cx="85" cy="55" r="3" fill="#564105"/>
+  <circle cx="95" cy="55" r="3" fill="#564105"/>
+  <circle cx="105" cy="55" r="3" fill="#564105"/>
+  <circle cx="85" cy="65" r="3" fill="#564105"/>
+  <circle cx="95" cy="65" r="3" fill="#564105"/>
+  <circle cx="105" cy="65" r="3" fill="#564105"/>
+</svg>

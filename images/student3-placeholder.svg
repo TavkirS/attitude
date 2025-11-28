@@ -1,0 +1,9 @@
+<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="30" cy="30" r="30" fill="#FEF9E1"/>
+  <circle cx="30" cy="25" r="12" fill="#564105"/>
+  <rect x="24" y="37" width="12" height="15" rx="2" fill="#E98C00"/>
+  <!-- Glasses -->
+  <circle cx="26" cy="23" r="4" fill="none" stroke="#564105" stroke-width="1"/>
+  <circle cx="34" cy="23" r="4" fill="none" stroke="#564105" stroke-width="1"/>
+  <line x1="30" y1="23" x2="30" y2="23" stroke="#564105" stroke-width="3"/>
+</svg>
